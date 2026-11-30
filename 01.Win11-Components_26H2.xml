@@ -1,16 +1,16 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Preset isAutoSaved="true" xmlns="urn:schemas-nliteos-com:pn.v1">
-	<Date>10/14/2026 20:35:04</Date>
+	<Date selected="11/30/2026 01:44:08">11/30/2026 01:44:08</Date>
 	<Version>1.1</Version>
 	<AppInfo>
-		<Version>2026.10.12522</Version>
+		<Version>2026.11.13137</Version>
 		<Licensed>Yes</Licensed>
 		<Protections>Yes</Protections>
-		<Host>Windows 11 Education 26H2 x64 - 10.0.26300.9711 (en-US)</Host>
+		<Host>Windows 11 Education 26H2 x64 - 10.0.26300.9974 (en-US)</Host>
 	</AppInfo>
 	<ImageInfo>
-		<Version mode="offline">Windows 11 Education 26H2 x64 - 10.0.26300.9711 (en-US)</Version>
-		<GUID>{88CB0939-0DD2-40EC-82AF-D2213843F5A6}</GUID>
+		<Version mode="offline">Windows 11 Education 26H2 x64 - 10.0.26300.10075 (en-US)</Version>
+		<GUID>{8B66C67B-E8C1-4659-AF86-2FB9F514BF0D}</GUID>
 	</ImageInfo>
 	<RemoveComponents AppRemovalMode="DISM" RemovalMode="Custom" RemovalModeAppCleanup="false" RemovalModeLegacy="true">
 		<c>accessibility_cursors 'Mouse Pointers (Accessibility tools)'</c>
@@ -53,7 +53,6 @@
 		<c>driver_c_smartcard.inf</c>
 		<c>driver_c_smartcardfilter.inf</c>
 		<c>driver_c_smartcardreader.inf</c>
-		<c>driver_c_volsnap.inf</c>
 		<c>driver_cht4vx64.inf</c>
 		<c>driver_ehstorpwddrv.inf</c>
 		<c>driver_ehstortcgdrv.inf</c>
@@ -251,7 +250,6 @@
 		<c>driver_usbcciddriver.inf</c>
 		<c>driver_usbcir.inf</c>
 		<c>driver_usbprint.inf</c>
-		<c>driver_volsnap.inf</c>
 		<c>driver_wdmvsc.inf</c>
 		<c>driver_wfcvsc.inf</c>
 		<c>driver_wgencounter.inf</c>
@@ -343,7 +341,6 @@
 		<c>microsoft.lockapp 'Windows Default Lock Screen'</c>
 		<c>microsoft.microsoftedge 'Microsoft Edge (Legacy)'</c>
 		<c>microsoft.microsoftedge.stable 'Microsoft Edge (Chromium)'</c>
-		<c>microsoft.microsoftedgedevtoolsclient 'Microsoft Edge DevTools Client'</c>
 		<c>microsoft.microsoftofficehub 'Microsoft 365 Copilot'</c>
 		<c>microsoft.microsoftsolitairecollection 'Solitaire &amp; Casual Games'</c>
 		<c>microsoft.microsoftstickynotes 'Microsoft Sticky Notes'</c>
@@ -369,7 +366,7 @@
 		<c>microsoft.windows.peopleexperiencehost 'Windows Shell Experience'</c>
 		<c>microsoft.windows.photos 'Microsoft Photos'</c>
 		<c>microsoft.windows.pinningconfirmationdialog 'PinningConfirmationDialog'</c>
-		<c>microsoft.windows.printqueueactioncenter 'PrintQueueActionCenter'</c>
+		<c>microsoft.windows.printqueueactioncenter 'Print Queue'</c>
 		<c>microsoft.windows.secureassessmentbrowser 'Take a Test'</c>
 		<c>microsoft.windows.xgpuejectdialog 'Safely Remove Device'</c>
 		<c>microsoft.windowsalarms 'Windows Clock'</c>
@@ -479,6 +476,7 @@
 		<c>windowstogo 'Windows To Go'</c>
 		<c>windowsupdate 'Windows Update'</c>
 		<c>wuqisvc 'Microsoft Usage and Quality Insights'</c>
+		<c>xboxgamedvr 'Game DVR'</c>
 	</RemoveComponents>
 	<Compatibility>
 		<ComponentFeatures>
@@ -580,7 +578,10 @@
 	<Packages>
 		<Options>
 			<CleanHotfixedLeftovers>5</CleanHotfixedLeftovers>
+			<CleanApps>true</CleanApps>
+			<OptimizeAppX>true</OptimizeAppX>
 		</Options>
+		<File>C:\Users\Administrator\Desktop\Beta_Testing\Sources\Sxs\microsoft-windows-netfx3-ondemand-package~31bf3856ad364e35~amd64~~.cab</File>
 	</Packages>
 	<Unattended mode="0">
 		<settings pass="oobeSystem">
@@ -607,7 +608,6 @@
 					<HideLocalAccountScreen>true</HideLocalAccountScreen>
 					<HideOnlineAccountScreens>true</HideOnlineAccountScreens>
 					<HideWirelessSetupInOOBE>true</HideWirelessSetupInOOBE>
-					<NetworkLocation>Home</NetworkLocation>
 					<ProtectYourPC>3</ProtectYourPC>
 				</OOBE>
 				<UserAccounts>
