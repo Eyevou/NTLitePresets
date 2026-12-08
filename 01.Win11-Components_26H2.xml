@@ -332,6 +332,7 @@
 		<c>microsoft.bingsearch 'Microsoft Bing'</c>
 		<c>microsoft.bingweather 'MSN Weather'</c>
 		<c>microsoft.bioenrollment 'Windows Hello Setup'</c>
+		<c>microsoft.copilot 'Copilot'</c>
 		<c>microsoft.creddialoghost 'Credential Dialog'</c>
 		<c>microsoft.ecapp 'Eye Control'</c>
 		<c>microsoft.gamingapp 'Xbox App'</c>
