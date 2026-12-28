@@ -1,16 +1,16 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Preset isAutoSaved="true" xmlns="urn:schemas-nliteos-com:pn.v1">
-	<Date selected="11/30/2026 01:44:08">11/30/2026 01:44:08</Date>
+	<Date selected="12/28/2026 13:29:57">12/28/2026 13:29:57</Date>
 	<Version>1.1</Version>
 	<AppInfo>
-		<Version>2026.11.13137</Version>
+		<Version>2026.12.13757</Version>
 		<Licensed>Yes</Licensed>
 		<Protections>Yes</Protections>
-		<Host>Windows 11 Education 26H2 x64 - 10.0.26300.9974 (en-US)</Host>
+		<Host>Windows 11 Education 26H2 x64 - 10.0.26300.10253 (en-US)</Host>
 	</AppInfo>
 	<ImageInfo>
-		<Version mode="offline">Windows 11 Education 26H2 x64 - 10.0.26300.10075 (en-US)</Version>
-		<GUID>{8B66C67B-E8C1-4659-AF86-2FB9F514BF0D}</GUID>
+		<Version mode="offline">Windows 11 Education 26H2 x64 - 10.0.26300.10253 (en-US)</Version>
+		<GUID>{270512AB-3E3E-4051-B939-CF6E50A0BDFF}</GUID>
 	</ImageInfo>
 	<RemoveComponents AppRemovalMode="DISM" RemovalMode="Custom" RemovalModeAppCleanup="false" RemovalModeLegacy="true">
 		<c>accessibility_cursors 'Mouse Pointers (Accessibility tools)'</c>
@@ -392,6 +392,7 @@
 		<c>msteams 'Microsoft Teams'</c>
 		<c>ndu 'Network Data Usage Monitoring Driver'</c>
 		<c>netbios 'NetBIOS over TCP transport'</c>
+		<c>netspeedtest 'Network speed test'</c>
 		<c>nfc 'Near Field Communication (NFC)'</c>
 		<c>notepad 'Notepad (Legacy)'</c>
 		<c>offlinefiles 'Offline Files'</c>
@@ -506,6 +507,7 @@
 			<Feature enabled="no">OOBE</Feature>
 			<Feature enabled="no">PITR</Feature>
 			<Feature enabled="no">Printing</Feature>
+			<Feature enabled="no">RazerFirmware</Feature>
 			<Feature enabled="no">Recommended-All</Feature>
 			<Feature enabled="no">RDPServer</Feature>
 			<Feature enabled="no">SamsungSwitch</Feature>
